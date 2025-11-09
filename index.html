@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CV interactivo de Carlos Meneses - Ingeniero en Tecnologías de la Información">
+    <title>CV - Carlos Meneses</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Botón para cambiar entre modo claro y oscuro -->
+    <button class="btn-tema" id="btnTema" aria-label="Cambiar tema">🌙</button>
+
+    <div class="container">
+        <!-- Encabezado con información principal -->
+        <header>
+            <img src="assets/img.jpg" 
+                 alt="Foto de Carlos Meneses" 
+                 class="foto-perfil">
+            <div class="header-info">
+                <h1>Carlos Vicente Meneses Morales</h1>
+                <p>Ingeniero en Tecnologías de la Información</p>
+            </div>
+            <div class="contacto">
+                <a href="#">
+                    <i class="fas fa-phone"></i> 0998346261
+                </a>
+                <a href="#">
+                    <i class="fas fa-envelope"></i> carlosocharly1@hotmail.com
+                </a>
+                <a href="#">
+                    <i class="fas fa-map-marker-alt"></i> Quito-Chiriyacu
+                </a>
+            </div>
+        </header>
+
+        <main>
+            <!-- Sección: Sobre Mí -->
+            <section class="seccion">
+                <div class="seccion-header" onclick="toggleSeccion('perfil')">
+                    <h2><i class="fas fa-user"></i> Sobre Mí</h2>
+                    <span class="toggle-icon" id="icon-perfil">▼</span>
+                </div>
+                <div class="seccion-contenido" id="perfil">
+                    <p>
+                        Ingeniero en formación en Tecnologías de la Información con experiencia en 
+                        aseguramiento de calidad (QA) en proyectos de software. Actualmente orientado 
+                        al desarrollo de aplicaciones web en Frontend, con interés en metodologías 
+                        ágiles, pruebas automatizadas y buenas prácticas de programación. Cuento con 
+                        habilidades para trabajar en equipo, aprender con rapidez y aportar soluciones 
+                        eficientes a problemas técnicos.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Sección: Educación -->
+            <section class="seccion">
+                <div class="seccion-header" onclick="toggleSeccion('educacion')">
+                    <h2><i class="fas fa-graduation-cap"></i> Educación</h2>
+                    <span class="toggle-icon" id="icon-educacion">▼</span>
+                </div>
+                <div class="seccion-contenido" id="educacion">
+                    <div class="educacion-item">
+                        <h3>Ingeniería en Tecnologías de la Información</h3>
+                        <p><strong>Universidad de las Fuerzas Armadas ESPE</strong></p>
+                        <p>2022 - Presente (Últimos semestres)</p>
+                    </div>
+                    <div class="educacion-item">
+                        <h3>Curso de Programación Profesional</h3>
+                        <p><strong>4Geeks Academy</strong></p>
+                        <p>2025 - En curso</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección: Experiencia -->
+            <section class="seccion">
+                <div class="seccion-header" onclick="toggleSeccion('experiencia')">
+                    <h2><i class="fas fa-briefcase"></i> Experiencia</h2>
+                    <span class="toggle-icon" id="icon-experiencia">▼</span>
+                </div>
+                <div class="seccion-contenido" id="experiencia">
+                    <div class="experiencia-item">
+                        <h3>QA Tester Junior</h3>
+                        <p class="empresa">PLUGTHEM S.A</p>
+                        <p class="fecha">Enero 2024 - Julio 2025</p>
+                        <ul>
+                            <li>Ejecución de pruebas y reporte de incidencias</li>
+                            <li>Colaboración con equipo de desarrollo para optimizar entregas</li>
+                            <li>Conocimientos en metodologías ágiles (Scrum y Kanban)</li>
+                            <li>Manejo de ambiente de pruebas y programación</li>
+                            <li>Control de versiones con Git y Sourcetree</li>
+                        </ul>
+                    </div>
+
+                    <div class="experiencia-item">
+                        <h3>Dependiente de Farmacia</h3>
+                        <p class="empresa">FARMAENLACE</p>
+                        <p class="fecha">Enero 2023 - Diciembre 2023</p>
+                        <ul>
+                            <li>Conocimientos en farmacología</li>
+                            <li>Control de inventarios</li>
+                            <li>Atención al cliente</li>
+                        </ul>
+                    </div>
+
+                    <div class="experiencia-item">
+                        <h3>Dependiente de Farmacia</h3>
+                        <p class="empresa">CORPORACIÓN GPF - FYBECA</p>
+                        <p class="fecha">Febrero 2018 - Enero 2023</p>
+                        <ul>
+                            <li>Conocimientos en farmacología</li>
+                            <li>Control de inventarios</li>
+                            <li>Atención al cliente</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección: Habilidades -->
+            <section class="seccion">
+                <div class="seccion-header" onclick="toggleSeccion('habilidades')">
+                    <h2><i class="fas fa-code"></i> Habilidades</h2>
+                    <span class="toggle-icon" id="icon-habilidades">▼</span>
+                </div>
+                <div class="seccion-contenido" id="habilidades">
+                    <div class="habilidades-grid">
+                        <div class="habilidad">HTML</div>
+                        <div class="habilidad">CSS</div>
+                        <div class="habilidad">Bootstrap</div>
+                        <div class="habilidad">JavaScript</div>
+                        <div class="habilidad">React</div>
+                        <div class="habilidad">Git / GitHub</div>
+                        <div class="habilidad">Scrum</div>
+                        <div class="habilidad">Kanban</div>
+                        <div class="habilidad">QA Testing</div>
+                        <div class="habilidad">Trabajo en equipo</div>
+                        <div class="habilidad">Resolución de problemas</div>
+                        <div class="habilidad">Aprendizaje rápido</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección: Enlaces -->
+            <section class="seccion">
+                <div class="seccion-header" onclick="toggleSeccion('enlaces')">
+                    <h2><i class="fas fa-link"></i> Enlaces</h2>
+                    <span class="toggle-icon" id="icon-enlaces">▼</span>
+                </div>
+                <div class="seccion-contenido" id="enlaces">
+                    <div class="enlaces">
+                        <a href="https://github.com/Carlos-Meneses1" target="_blank" rel="noopener noreferrer" class="enlace-card">
+                            <i class="fab fa-github icono"></i>
+                            <div>
+                                <h3>GitHub</h3>
+                                <p>Carlos-Meneses1</p>
+                            </div>
+                        </a>
+                        <a href="https://www.linkedin.com/in/carlos-meneses-1b0aaa2b0/" target="_blank" rel="noopener noreferrer" class="enlace-card">
+                            <i class="fab fa-linkedin icono"></i>
+                            <div>
+                                <h3>LinkedIn</h3>
+                                <p>Carlos Meneses</p>
+                            </div>
+                        </a>
+                        <a href="mailto:carlosocharly1@hotmail.com" class="enlace-card">
+                            <i class="fas fa-envelope icono"></i>
+                            <div>
+                                <h3>Email</h3>
+                                <p>Contáctame</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Pie de página -->
+        <footer>
+            <p>&copy; 2025 Carlos Meneses | Desarrollado con HTML, CSS y JavaScript</p>
+        </footer>
+    </div>
+
+    <!-- Enlace al archivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

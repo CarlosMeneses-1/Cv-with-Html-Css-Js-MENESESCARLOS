@@ -1,0 +1,295 @@
+/* ==================== VARIABLES CSS ==================== */
+:root {
+    --primario: #2563eb;
+    --secundario: #1e40af;
+    --fondo: #f8fafc;
+    --card: #ffffff;
+    --texto: #1e293b;
+    --texto-claro: #64748b;
+    --sombra: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* ==================== MODO OSCURO ==================== */
+body.modo-oscuro {
+    --fondo: #0f172a;
+    --card: #1e293b;
+    --texto: #f1f5f9;
+    --texto-claro: #94a3b8;
+}
+
+/* ==================== RESET BÁSICO ==================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ==================== ESTILOS GENERALES ==================== */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+    transition: all 0.3s;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ==================== BOTÓN TEMA ==================== */
+.btn-tema {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--primario);
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: var(--sombra);
+    z-index: 100;
+    transition: transform 0.3s;
+}
+
+.btn-tema:hover {
+    transform: scale(1.1);
+}
+
+/* ==================== HEADER ==================== */
+header {
+    background: linear-gradient(135deg, var(--primario), var(--secundario));
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+
+.foto-perfil {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid rgba(255,255,255,0.3);
+    object-fit: cover;
+}
+
+.header-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* Información de contacto */
+.contacto {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+}
+
+.contacto a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 20px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.3s;
+}
+
+.contacto a:hover {
+    background: rgba(255,255,255,0.3);
+}
+
+/* ==================== SECCIONES ==================== */
+.seccion {
+    background: var(--card);
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: var(--sombra);
+}
+
+/* Header de cada sección */
+.seccion-header {
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+    user-select: none;
+}
+
+.seccion h2 {
+    color: var(--primario);
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Icono de toggle */
+.toggle-icon {
+    font-size: 1.2rem;
+    color: var(--primario);
+    transition: transform 0.3s;
+}
+
+.toggle-icon.rotado {
+    transform: rotate(180deg);
+}
+
+/* Contenido de sección (acordeón) */
+.seccion-contenido {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s;
+}
+
+.seccion-contenido.abierto {
+    max-height: 2000px;
+    padding-top: 15px;
+}
+
+/* ==================== EXPERIENCIA ==================== */
+.experiencia-item {
+    border-left: 3px solid var(--primario);
+    padding-left: 15px;
+    margin-bottom: 20px;
+}
+
+.experiencia-item h3 {
+    color: var(--primario);
+    margin-bottom: 5px;
+}
+
+.experiencia-item .empresa {
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+.experiencia-item .fecha {
+    color: var(--texto-claro);
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.experiencia-item ul {
+    margin: 10px 0 0 20px;
+    color: var(--texto-claro);
+}
+
+.experiencia-item ul li {
+    margin-bottom: 5px;
+}
+
+/* ==================== EDUCACIÓN ==================== */
+.educacion-item {
+    padding: 15px;
+    background: var(--fondo);
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.educacion-item h3 {
+    color: var(--primario);
+    margin-bottom: 8px;
+}
+
+.educacion-item p {
+    color: var(--texto-claro);
+    font-size: 0.9rem;
+    margin-bottom: 3px;
+}
+
+/* ==================== HABILIDADES ==================== */
+.habilidades-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+}
+
+.habilidad {
+    padding: 12px;
+    background: var(--fondo);
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.habilidad:hover {
+    background: var(--primario);
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(37,99,235,0.3);
+}
+
+/* ==================== ENLACES ==================== */
+.enlaces {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.enlace-card {
+    padding: 20px;
+    background: var(--fondo);
+    border-radius: 8px;
+    text-decoration: none;
+    color: var(--texto);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: all 0.3s;
+}
+
+.enlace-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(37,99,235,0.3);
+}
+
+.enlace-card .icono {
+    font-size: 2rem;
+    color: var(--primario);
+}
+
+.enlace-card h3 {
+    color: var(--primario);
+    margin-bottom: 3px;
+}
+
+.enlace-card p {
+    color: var(--texto-claro);
+    font-size: 0.9rem;
+}
+
+/* ==================== FOOTER ==================== */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: var(--texto-claro);
+    font-size: 0.9rem;
+}
